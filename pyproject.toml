@@ -1,0 +1,11 @@
+[project]
+name = "testlearn"
+version = "0.1.0"
+description = "A small test project for the workspace"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
